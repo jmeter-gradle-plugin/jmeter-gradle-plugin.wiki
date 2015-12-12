@@ -3,7 +3,7 @@ User settable parameters:
     File jmLog
     File testFileDir
     File jmPropertyFile             //maps to -p, --propfile
-    File jmAddProp = null           //maps to -q, --addprop
+    File jmAddProp                  //maps to -q, --addprop
     File customReportXslt
 
     Boolean ignoreErrors
