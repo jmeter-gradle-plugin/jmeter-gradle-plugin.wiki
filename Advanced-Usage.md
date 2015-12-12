@@ -2,7 +2,8 @@ User settable parameters:
 
     File jmLog
     File testFileDir
-    File jmPropertyFile //maps to -p, --propfile
+    File jmPropertyFile             //maps to -p, --propfile
+    File jmAddProp = null           //maps to -q, --addprop
     File customReportXslt
 
     Boolean ignoreErrors
@@ -11,15 +12,14 @@ User settable parameters:
     Boolean enableReports
     Boolean enableExtendedReports
 
-    List<File> jmTestFiles
+    List<File> jmTestFiles           //maps to -t, --testfile
     List<File> jmUserPropertiesFiles //maps to -S, --systemPropertyFile
+    List<String> jmSystemProperties  //maps to -D, --systemproperty
+    List<String> jmUserProperties    //maps to -J, --jmeterproperty
     List<String> jmPluginJars
-    List<String> jmUserProperties //maps to -J, --jmeterproperty
     List<String> includes
     List<String> excludes 
 
-    String jmVersion
-    String jmPluginVersion
     String resultFilenameTimestamp
     String reportPostfix
     String reportXslt
@@ -28,7 +28,7 @@ User settable parameters:
 
 
 
-Supported JMeter commandline arguments:
+Supported JMeter commandline arguments ([see full list here](http://jmeter.apache.org/usermanual/get-started.html#options)):
 
 	-p, --propfile {argument}, the jmeter property file to use
 	-q, --addprop {argument}, additional property file(s)
@@ -47,6 +47,7 @@ Unsupported, could be added in the future:
 	-a, --password {argument}, Set password for proxy server that JMeter is to use
 
 Unsupported, unlikely to be added:
+
 	-h, --help, print usage information and exit
 	-v, --version, print the version information and exit
 	-n, --nongui, run JMeter in nongui mode
