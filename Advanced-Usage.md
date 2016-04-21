@@ -5,7 +5,10 @@ User settable parameters:
     File jmPropertyFile             //maps to -p, --propfile
     File jmAddProp                  //maps to -q, --addprop
     File customReportXslt
-           -XmsSTRING -XmxSTRING
+
+    maxHeapSize = STRING        -XmsSTRING -XmxSTRING  (usage maxHeapSize= "-Xms1024  -Xmx4096")
+
+
     Boolean ignoreErrors
     Boolean ignoreFailures
     Boolean remote
