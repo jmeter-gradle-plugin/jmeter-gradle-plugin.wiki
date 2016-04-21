@@ -5,7 +5,7 @@ User settable parameters:
     File jmPropertyFile             //maps to -p, --propfile
     File jmAddProp                  //maps to -q, --addprop
     File customReportXslt
-
+           -XmsSTRING -XmxSTRING
     Boolean ignoreErrors
     Boolean ignoreFailures
     Boolean remote
