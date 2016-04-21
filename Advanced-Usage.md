@@ -6,8 +6,8 @@ User settable parameters:
     File jmAddProp                  //maps to -q, --addprop
     File customReportXslt
 
-    maxHeapSize = STRING        //-XmsSTRING -XmxSTRING  (usage maxHeapSize= 1024m)  Note minHeap is not added yet.
-
+    maxHeapSize = STRING        // maps to -XmxSTRING  (usage maxHeapSize= '1024m')
+    minHeapSize = STRING        // maps to -XmsSTRING  (usage maxHeapSize= '1024m')
 
     Boolean ignoreErrors
     Boolean ignoreFailures
