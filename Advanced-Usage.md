@@ -13,7 +13,7 @@ User settable parameters:
     Boolean enableExtendedReports
 
     List<File> jmTestFiles           //maps to -t, --testfile
-    List<File> jmUserPropertiesFiles //maps to -S, --systemPropertyFile
+    List<File> jmSystemPropertiesFiles //maps to -S, --systemPropertyFile
     List<String> jmSystemProperties  //maps to -D, --systemproperty
     List<String> jmUserProperties    //maps to -J, --jmeterproperty
     List<String> jmPluginJars
