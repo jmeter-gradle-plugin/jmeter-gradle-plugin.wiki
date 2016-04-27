@@ -1,6 +1,6 @@
 User settable parameters:
 
-    File jmLog
+    File jmLog                      //maps to -l
       usage: jmLog = file("$buildDir/something.log")
 
     File testFileDir
@@ -11,10 +11,10 @@ User settable parameters:
     List<String> jmSystemProperties 
       usage: jmSystemProperties = ['-Dkey1=value1', '-Djavax.net.ssl.keyStore=./keystore', '-XX:+UseG1GC']
 
-    String maxHeapSize            //maps to -Xmx
+    String maxHeapSize              //maps to -Xmx
       usage: maxHeapSize = '1024m'
 
-    String minHeapSize            //maps to -Xms
+    String minHeapSize              //maps to -Xms
       usage: maxHeapSize = '1024m'
 
     Boolean ignoreErrors
