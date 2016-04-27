@@ -3,7 +3,7 @@
 Create a build.gradle file and include the jmeter plugin as follows:
 
 	plugins {
-	  id "net.foragerr.jmeter" version "1.0.3-2.13"
+	  id "net.foragerr.jmeter" version "1.0.5-2.13"
 	}
 
 ## Configure JMeter
