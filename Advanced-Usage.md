@@ -1,13 +1,21 @@
 User settable parameters:
 
     File jmLog
+      usage: jmLog = file("$buildDir/something.log")
+
     File testFileDir
     File jmPropertyFile             //maps to -p, --propfile
     File jmAddProp                  //maps to -q, --addprop
     File customReportXslt
 
-    maxHeapSize = STRING        // maps to -XmxSTRING  (usage maxHeapSize= '1024m')
-    minHeapSize = STRING        // maps to -XmsSTRING  (usage maxHeapSize= '1024m')
+    List<String> jmSystemProperties 
+      usage: jmSystemProperties = ['-Dkey1=value1', '-Djavax.net.ssl.keyStore=./keystore', '-XX:+UseG1GC']
+
+    String maxHeapSize            //maps to -Xmx
+      usage: maxHeapSize = '1024m'
+
+    String minHeapSize            //maps to -Xms
+      usage: maxHeapSize = '1024m'
 
     Boolean ignoreErrors
     Boolean ignoreFailures
