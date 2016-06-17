@@ -13,7 +13,7 @@ include the following in your build.gradle (Optional - if this section is not de
 
 	jmeter {
 	  jmTestFiles = [file("src/test/jmeter/test2.jmx")] //if jmx file is not in the default location
-	  jmUserPropertiesFiles = [file("src/test/jmeter/user.properties")] //to add additional user properties
+	  jmSystemPropertiesFiles= [file("src/test/jmeter/jmeter.properties")] //to add additional system properties
 	  enableExtendedReports = true //produce Graphical and CSV reports
 	}
 
