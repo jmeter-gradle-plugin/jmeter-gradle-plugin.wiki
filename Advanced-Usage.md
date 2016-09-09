@@ -1,6 +1,6 @@
 User settable parameters:
 
-    File jmLog                      //maps to -l
+    File jmLog                      //maps to -j
       usage: jmLog = file("$buildDir/something.log")
 
     File testFileDir
