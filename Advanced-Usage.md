@@ -47,7 +47,7 @@ Supported JMeter commandline arguments ([see full list here](http://jmeter.apach
 	-J, --jmeterproperty {argument}={value}, Define additional JMeter properties
 	-D, --systemproperty {argument}={value}, Define additional System properties
 	-S, --systemPropertyFile {filename}, a property file to be added as System properties
-        -r, --runremote (non-GUI only), Start remote servers (as defined by the jmeter property remote_hosts)
+	-r, --runremote (non-GUI only), Start remote servers (as defined by the jmeter property remote_hosts)
 
 Unsupported, could be added in the future:
 
