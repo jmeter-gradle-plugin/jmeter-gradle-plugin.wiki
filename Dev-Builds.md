@@ -13,3 +13,5 @@ This project is [Travis](https://travis-ci.org/) CI enabled to automatically bui
 			classpath "net.foragerr.jmeter:jmeter-gradle-plugin:+"
 		}
 	}
+
+    apply plugin: 'net.foragerr.jmeter'
