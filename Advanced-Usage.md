@@ -50,7 +50,7 @@ Supported JMeter commandline arguments ([see full list here](http://jmeter.apach
 
 Unsupported, could be added in the future:
 
-	-j, --jmeterlogfile {argument}, the jmeter log file
+	-l, --logfile {argument}, the file to log samples to
 	-H, --proxyHost {argument}, Set a proxy server for JMeter to use
 	-P, --proxyPort {argument}, Set proxy server port for JMeter to use
 	-u, --username {argument}, Set username for proxy server that JMeter is to use
