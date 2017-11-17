@@ -48,7 +48,7 @@ Supported JMeter commandline arguments ([see full list here](http://jmeter.apach
 	-D, --systemproperty {argument}={value}, Define additional System properties
 	-S, --systemPropertyFile {filename}, a property file to be added as System properties
 	-r, --runremote (non-GUI only), Start remote servers (as defined by the jmeter property remote_hosts)
--G, --globalproperty (argument)[=(value)], Define Global properties (sent to servers), e.g. -Gport=123,  or -Gglobal.properties
+        -G, --globalproperty (argument)[=(value)], Define Global properties (sent to servers), e.g. -Gport=123,  or -Gglobal.properties
 
 Unsupported, could be added in the future:
 
