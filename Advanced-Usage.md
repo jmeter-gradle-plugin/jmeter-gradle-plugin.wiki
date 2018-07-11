@@ -20,8 +20,6 @@ User settable parameters:
     Boolean ignoreErrors
     Boolean ignoreFailures
     Boolean remote
-    Boolean enableReports
-    Boolean enableExtendedReports
 
     List<File> jmTestFiles           //maps to -t, --testfile
     List<File> jmSystemPropertiesFiles //maps to -S, --systemPropertyFile
